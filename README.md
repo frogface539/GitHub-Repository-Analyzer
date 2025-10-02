@@ -66,4 +66,7 @@ Enter your query in the input box and get detailed answers about the repository.
 * **FAISS** for vector search
 * **Streamlit** for the UI
 
+## Connect with Me
+
+Feel free to connect or reach out on LinkedIn: [Lakshay Jain](https://www.linkedin.com/in/lakshay-jain-a48979289/)
 ```
