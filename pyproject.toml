@@ -1,0 +1,17 @@
+[project]
+name = "github-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu",
+    "gitpython",
+    "groq",
+    "langchain",
+    "langchain-community>=0.3.30",
+    "langchain-groq>=0.3.8",
+    "python-dotenv",
+    "sentence-transformers",
+    "streamlit",
+]
